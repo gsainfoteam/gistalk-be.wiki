@@ -1,2 +1,2 @@
-Gistalk의 Backend Repository입니다.  
-맴버 정보
+# Gistalk
+Gistalk의 Backend Repository에 대한 설명이 있는 Wiki입니다.
