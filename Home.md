@@ -1,1 +1,1 @@
-Welcome to the gistalk-be wiki!
+Gistalk의 Backend Repository입니다.
